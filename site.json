@@ -31,6 +31,18 @@
       "url": "https://peterincan95.github.io/asteroid-visualization/",
       "screenshot": "screenshots/asteroid-visualization.webp",
       "crop": { "x": 50, "y": 48, "zoom": 1.7 }
+    },
+    {
+      "title": "X-Alps 2025: Race Start",
+      "url": "https://peterincan95.github.io/x-alps-visualization/",
+      "screenshot": "screenshots/x-alps.webp",
+      "crop": { "x": 53, "y": 57, "zoom": 2.2 }
+    },
+    {
+      "title": "Boston 311 Request Explorer",
+      "url": "https://peterincan95.github.io/boston-311-calls/",
+      "screenshot": "screenshots/boston-311.webp",
+      "crop": { "x": 28, "y": 40, "zoom": 2 }
     }
   ]
 }
