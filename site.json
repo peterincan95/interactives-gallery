@@ -43,6 +43,12 @@
       "url": "https://peterincan95.github.io/boston-311-calls/",
       "screenshot": "screenshots/boston-311.webp",
       "crop": { "x": 28, "y": 40, "zoom": 2 }
+    },
+    {
+      "title": "One day over the Palisades Fire",
+      "url": "https://peterincan95.github.io/aerial-firefighting/",
+      "screenshot": "screenshots/aerial-firefighting.webp",
+      "crop": { "x": 50, "y": 40, "zoom": 1.8 }
     }
   ]
 }
