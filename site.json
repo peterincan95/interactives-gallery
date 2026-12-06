@@ -54,7 +54,7 @@
       "title": "Elevation Ridgelines",
       "url": "https://peterincan95.github.io/elevation-ridgelines/",
       "screenshot": "screenshots/elevation-ridgelines.webp",
-      "crop": { "x": 81, "y": 27, "zoom": 2.2 }
+      "crop": { "x": 81, "y": 22, "zoom": 2.2 }
     }
   ]
 }
