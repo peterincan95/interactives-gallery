@@ -55,6 +55,12 @@
       "url": "https://peterincan95.github.io/elevation-ridgelines/",
       "screenshot": "screenshots/elevation-ridgelines.webp",
       "crop": { "x": 81, "y": 22, "zoom": 2.2 }
+    },
+    {
+      "title": "AirVenture 2026: Flights over Oshkosh",
+      "url": "https://peterincan95.github.io/oshkosh/",
+      "screenshot": "screenshots/airventure-2026.webp",
+      "crop": { "x": 47, "y": 50, "zoom": 1.6 }
     }
   ]
 }
