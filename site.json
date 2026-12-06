@@ -49,6 +49,12 @@
       "url": "https://peterincan95.github.io/aerial-firefighting/",
       "screenshot": "screenshots/aerial-firefighting.webp",
       "crop": { "x": 50, "y": 40, "zoom": 1.8 }
+    },
+    {
+      "title": "Elevation Ridgelines",
+      "url": "https://peterincan95.github.io/elevation-ridgelines/",
+      "screenshot": "screenshots/elevation-ridgelines.webp",
+      "crop": { "x": 81, "y": 27, "zoom": 2.2 }
     }
   ]
 }
