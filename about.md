@@ -23,7 +23,7 @@ Claude Code using the Opus 5.5 model was my primary AI coding tool for this proj
   - Mocking up designs in Figma and supplying the AI with screenshots from maps I made in Blender or ArcGIS Pro. Then being explicit about how to use those design references ("copy this colour scheme exactly.")
   - Deciding which parameters I wanted direct control over and having the assistant build helper apps and control panels to input them. Ultimately I ended up building a simple editor overlay that let me drill in and tinker with symbology, copy and styling where I wanted to.
 - **Leave room to breathe:** It's really easy to fall down the rabbit hole of "just one more feature". It was important to take some time to test out each iteration, and sometimes leave a project to rest for a few days, then come back to it with fresh eyes.
-- **There's no going back**: At various points since getting into cartography, I've thought "this'll be the year that I buckle down and learn Python." Or learn JavaScript. Now I know that's never going to happen. Likewise I don't see myself ever opening a drag-and-drop website editor or data-vis tool again. When it comes to coding, it's hard to imagine that AI won't be heavily involved going forward. 
+- **There's no going back (at least for some tasks)**: At various points since getting into cartography, I've thought "this'll be the year that I buckle down and learn Python." Or learn JavaScript. Now I know that's never going to happen. Likewise I don't see myself ever opening a drag-and-drop website editor or data-vis tool again. When it comes to coding, it's hard to imagine that AI won't be heavily involved going forward. 
 
 ## The siren's call is strong
 
