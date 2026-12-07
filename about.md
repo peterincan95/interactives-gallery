@@ -50,5 +50,5 @@ Remember to breathe.
 
 Hi! I'm Peter. I'm a designer with the Creative Lab at Esri. I make maps. I  post most of my work [here](https://peteratwoodprojects.wordpress.com/), or [here](https://www.linkedin.com/in/peter-atwood-60b9ba18a/). If you're interested in learning more about the project, or any of the apps here, or if you're interested in sharing how you're navigating these uncertain waters, please don't hesitate to get in touch!
 
-—Peter Atwood, Nov 2026
+—Peter Atwood, Dec 2026
 
