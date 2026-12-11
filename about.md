@@ -1,13 +1,15 @@
+# On Making Maps with Robots
+
 ## What is this project?
 
 Like a lot of cartographers, I've spent the last several months watching my social media feeds fill up with increasingly impressive examples of vibe-coded mapping and data-vis projects. After talking to some friends and colleagues about how they have been exploring the incorporation of AI tools in their GIS and cartography workflows, I decided it was time to temper my anxiety and explore what this strange new world offers.
-I've used AI tools to a limited extent for several years, but largely restricted to writing Python scripts for processing data, and have been hesitant about letting them anywhere near the actual design side of the process.
+I've used AI tools to a limited extent for several years, but  it's been largely restricted to writing Python scripts for processing data. I've have been largely largely resistant to letting them anywhere near the actual design side of the process.
 
 For this project, I decided to take a series of maps and datasets that I've worked with in the past and turn them into interactive published web apps that would allow users to explore the data in a curated way.
 
 My goal was to see if I could use these tools in a careful and responsible way to make things that I still feel a sense of creative ownership over. I really like Giorgia Lupi's piece [*In Defense of the Detour: On Craft, A.I. and what gets lost when we skip the slow part*](https://www.nytimes.com/interactive/2026/09/27/opinion/ai-art-creativity.html), and I wanted to see if I could incorporate AI into a cartographic design workflow while still maintaining the slow, playful iteration that makes the creative process so enjoyable for me, and feeling like my personal style isn't being lost.
 
-I'm still mulling over what I've learned and where I'm going to take things from here, but briefly, here are the things that I've learned.
+I'm still mulling over what I've learned and where I'm going to take things from here, but briefly, here are a few preliminary takeaways.
 
 ## What tools did you use?
 
@@ -23,7 +25,7 @@ Claude Code using the Opus 5.5 model was my primary AI coding tool for this proj
   - Mocking up designs in Figma and supplying the AI with screenshots from maps I made in Blender or ArcGIS Pro. Then being explicit about how to use those design references ("copy this colour scheme exactly.")
   - Deciding which parameters I wanted direct control over and having the assistant build helper apps and control panels to input them. Ultimately I ended up building a simple editor overlay that let me drill in and tinker with symbology, copy and styling where I wanted to.
 - **Leave room to breathe:** It's really easy to fall down the rabbit hole of "just one more feature". It was important to take some time to test out each iteration, and sometimes leave a project to rest for a few days, then come back to it with fresh eyes.
-- **There's no going back (at least for some tasks)**: At various points since getting into cartography, I've thought "this'll be the year that I buckle down and learn Python." Or learn JavaScript. Now I know that's never going to happen. Likewise I don't see myself ever opening a drag-and-drop website editor or data-vis tool again. When it comes to coding, it's hard to imagine that AI won't be heavily involved going forward. 
+- **There's no going back (at least for some tasks):** At various points since getting into cartography, I've thought "this'll be the year that I buckle down and learn Python." Or learn JavaScript. Now I know that's never going to happen. Likewise I don't see myself ever opening a drag-and-drop website editor or data-vis tool again. When it comes to coding, it's hard to imagine that AI won't be heavily involved going forward. 
 
 ## The siren's call is strong
 

@@ -7,6 +7,7 @@
   --text-soft: #c4c7cd;
   --muted: #8b9099;
   --accent: #7aa2ff;
+  --accent-strong: #f2b36b;
   --radius: 14px;
   --gutter: 16px;
 }
@@ -20,7 +21,7 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: "Roboto", system-ui, sans-serif;
-  font-size: 16px;
+  font-size: 20px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -179,10 +180,11 @@ main { padding-top: 40px; padding-bottom: 80px; }
 
 /* About */
 .prose { max-width: 680px; margin: 0 auto; }
-.prose h1 { font-size: 34px; font-weight: 500; line-height: 1.2; margin: 0 0 24px; }
-.prose h2 { font-size: 22px; font-weight: 500; margin: 40px 0 12px; }
-.prose p, .prose ul, .prose ol { color: var(--text-soft); margin: 0 0 18px; }
+.prose h1 { font-size: 36px; font-weight: 500; line-height: 1.2; margin: 0 0 24px; }
+.prose h2 { font-size: 26px; font-weight: 500; margin: 40px 0 12px; }
+.prose p, .prose ul, .prose ol { color: var(--text-soft); line-height: 1.85; margin: 0 0 18px; }
 .prose li { margin-bottom: 6px; }
 .prose a { color: var(--accent); text-underline-offset: 3px; }
+.prose strong { color: var(--accent-strong); }
 .prose code { background: var(--surface); padding: 2px 6px; border-radius: 6px; font-size: .9em; }
 .prose img { max-width: 100%; border-radius: var(--radius); }
