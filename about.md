@@ -3,7 +3,7 @@
 ## What is this project?
 
 Like a lot of cartographers, I've spent the last several months watching my social media feeds fill up with increasingly impressive examples of vibe-coded mapping and data-vis projects. After talking to some friends and colleagues about how they have been exploring the incorporation of AI tools in their GIS and cartography workflows, I decided it was time to temper my anxiety and explore what this strange new world offers.
-I've used AI tools to a limited extent for several years, but  it's been largely restricted to writing Python scripts for processing data. I've have been largely resistant to letting them anywhere near the actual design side of the process.
+I've used AI tools to a limited extent for several years, but  it's been largely restricted to writing Python scripts for processing data. I've been largely resistant to letting them anywhere near the actual design side of the process.
 
 For this project, I decided to take a series of maps and datasets that I've worked with in the past and turn them into interactive published web apps that would allow users to explore the data in a curated way.
 
