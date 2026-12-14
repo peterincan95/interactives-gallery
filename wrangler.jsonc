@@ -1,0 +1,19 @@
+// Cloudflare deploy of the gallery (the GitHub Pages copy is unaffected).
+// Deploy: npx wrangler deploy
+{
+  "name": "interactives-gallery",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Holds the bare domain until the portfolio launches; remove these then.
+  "routes": [
+    { "pattern": "peteratwoodmaps.com", "custom_domain": true },
+    { "pattern": "www.peteratwoodmaps.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    // Run worker.js first so www requests can be redirected to the bare domain.
+    "run_worker_first": true
+  }
+}
