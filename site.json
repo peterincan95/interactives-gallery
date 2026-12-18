@@ -73,6 +73,12 @@
       "url": "https://peterincan95.github.io/lodes-explorer/",
       "screenshot": "screenshots/lodes-explorer.webp",
       "crop": { "x": 50, "y": 50, "zoom": 1 }
+    },
+    {
+      "title": "Orbit",
+      "url": "https://peterincan95.github.io/orbit/",
+      "screenshot": "screenshots/orbit.webp",
+      "crop": { "x": 50, "y": 48, "zoom": 1 }
     }
   ]
 }
